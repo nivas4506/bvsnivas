@@ -4,7 +4,7 @@ export const portfolio = {
   tagline: "CS Engineer · AI Infrastructure · Containerized Systems",
   email: "bvsnivaschowdary@gmail.com",
   phone: "+91 7997045477",
-  resume: "/Nivas.CV.pdf",
+  resume: "/Nivas.pdf",
   status: "Open to research internships & SWE roles",
   socials: {
     github: "https://github.com/nivas4506",
