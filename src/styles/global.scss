@@ -3,8 +3,14 @@
 
 body {
   margin: 0;
-  cursor: none;
   background-color: var(--color-bg);
+}
+
+@media (hover: hover) and (pointer: fine) {
+  body.custom-cursor-active,
+  body.custom-cursor-active * {
+    cursor: none !important;
+  }
 }
 
 #root {
