@@ -9,7 +9,7 @@ export const portfolio = {
   socials: {
     github: "https://github.com/nivas4506",
     linkedin: "https://linkedin.com/in/bvsnivaschowdary",
-    twitter: "BvsNivasChow",
+    twitter: "BvsNivasChow2566",
     discord: "https://discord.com/@nivas.dev",
     instgram: "B.v.s.nivas_chowdary"
   },
