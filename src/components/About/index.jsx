@@ -69,12 +69,12 @@ const About = () => {
             <div className={styles.statLabel}>Started B.Tech</div>
           </div>
           <div className={styles.statCard}>
-            <div className={styles.statValue}>3</div>
+            <div className={styles.statValue}>5</div>
             <div className={styles.statLabel}>Projects Shipped</div>
           </div>
           <div className={styles.statCard}>
-            <div className={styles.statValue}>91.6%</div>
-            <div className={styles.statLabel}>Intermediate Score</div>
+            <div className={styles.statValue}>8.74</div>
+            <div className={styles.statLabel}>BTech CGPA</div>
           </div>
         </div>
       </div>
