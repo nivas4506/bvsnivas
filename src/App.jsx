@@ -6,6 +6,7 @@ import Skills from './components/Skills';
 import Certificates from './components/Certificates';
 import IndustrialCertificates from './components/IndustrialCertificates';
 import Projects from './components/Projects';
+import Memories from './components/Memories';
 import Contact from './components/Contact';
 import Footer from './components/Footer';
 import Cursor from './components/Cursor';
@@ -23,6 +24,7 @@ function App() {
         <Certificates />
         <IndustrialCertificates />
         <Projects />
+        <Memories />
         <Contact />
       </main>
       <Footer />

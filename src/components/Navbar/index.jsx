@@ -30,6 +30,7 @@ const Navbar = () => {
     { name: 'Certificates', href: '#certificates' },
     { name: 'Industrial', href: '#industrial-certificates' },
     { name: 'Projects', href: '#projects' },
+    { name: 'Memories', href: '#memories' },
     { name: 'Contact', href: '#contact' }
   ];
 

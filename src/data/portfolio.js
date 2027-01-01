@@ -286,5 +286,42 @@ export const portfolio = {
       sourceUrl: "https://github.com/nivas4506/ai-test-engineering-codex-hackathon.git",
       liveUrl: "https://ai-test-engineering-codex-hackathon.vercel.app/"
     }
+  ],
+  memories: [
+    {
+      title: "Bengaluru Tech Summit 2026",
+      location: "BIEC, Bengaluru",
+      date: "Nov 2026",
+      caption: "Exploring AI & Beyond at Bengaluru Tech Summit 2026.",
+      image: "/memory/bts-2026.jpeg"
+    },
+    {
+      title: "GDG DevFest 2026",
+      location: "Grand Hall",
+      date: "2026",
+      caption: "Connecting with the developer community at GDG DevFest.",
+      image: "/memory/devfest-2026.jpeg"
+    },
+    {
+      title: "Microsoft Campus, Hyderabad",
+      location: "Hyderabad, India",
+      date: "Apr 2026",
+      caption: "GitHub Copilot Dev Days 2026 at Microsoft Hyderabad.",
+      image: "/memory/microsoft-hyderabad.jpeg"
+    },
+    {
+      title: "AIIRM 2026 Conference",
+      location: "Amaravati, Andhra Pradesh",
+      date: "Nov 2026",
+      caption: "Receiving Certificate of Participation at AIIRM 2026 Track-2.",
+      image: "/memory/aiirm-2026.jpeg"
+    },
+    {
+      title: "KL University Team",
+      location: "KL University",
+      date: "2026",
+      caption: "Building and collaborating with peers at KL University.",
+      image: "/memory/kl-team.jpeg"
+    }
   ]
 }
