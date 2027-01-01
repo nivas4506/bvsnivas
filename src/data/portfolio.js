@@ -164,6 +164,68 @@ export const portfolio = {
       fileUrl: "/certificates/Langchain_for_agents_certificate_bvsnivaschowdary-gmail-com.pdf",
       icon: "simple-icons:langchain",
       badge: "AI & LLM Systems"
+    },
+    {
+      title: "Project: Deep Agents",
+      issuer: "LangChain Academy",
+      date: "2026",
+      description: "Hands-on course completion focused on building deep autonomous agents, multi-step reasoning, and production agentic workflows.",
+      fileUrl: "/certificates/B.v.s.%20Nivas%20Chowdary%20-%202026-06-03.pdf",
+      icon: "simple-icons:langchain",
+      badge: "AI & LLM Systems"
+    },
+    {
+      title: "Applied AI Foundations",
+      issuer: "OpenAI Academy",
+      date: "2026",
+      description: "Course completion covering applied artificial intelligence foundations, prompt engineering, and modern LLM system capabilities.",
+      fileUrl: "/certificates/OpenAI-Applied%20AI%20Foundation.pdf",
+      icon: "simple-icons:openai",
+      badge: "AI & LLM Systems"
+    },
+    {
+      title: "GitHub Copilot Dev Days 2026",
+      issuer: "GitHub · Microsoft, Hyderabad",
+      date: "2026",
+      description: "Hands-on workshop on GitHub Copilot, custom Copilot agents, Copilot CLI, VS Code, and agentic workflows for production-grade development.",
+      fileUrl: "/certificates/GitHub%20Dev%20Days.pdf",
+      icon: "github",
+      badge: "AI & Developer Tools"
+    },
+    {
+      title: "Linux Essentials",
+      issuer: "Cisco Networking Academy & NDG",
+      date: "2026",
+      description: "Statement of Achievement validating proficiency in Linux operating systems, system navigation, command-line execution, security, and file permissions.",
+      fileUrl: "/certificates/LinuxEssentials(main).pdf",
+      icon: "linux",
+      badge: "Systems & Linux"
+    }
+  ],
+  industrialCertificates: [
+    {
+      title: "GitHub Foundations",
+      issuer: "Microsoft · GitHub Certification Program",
+      date: "Oct 2026 – Oct 2028",
+      credentialId: "792C4E8A40EBF06A",
+      certNumber: "207BCK-986E50",
+      description: "Global Microsoft-issued certification validating foundational expertise in GitHub repositories, commits, branching, pull requests, project management, and collaborative engineering workflows.",
+      fileUrl: "/certificates/GitHub%20certificate.pdf",
+      verifyUrl: "https://learn.microsoft.com/en-us/users/bokkisamvenkatasainivas-6770/credentials/certification/github-foundations?tab=credentials-tab",
+      icon: "github",
+      badge: "Global Certification"
+    },
+    {
+      title: "GitHub Copilot",
+      issuer: "Microsoft · GitHub Certification Program",
+      date: "Oct 2026 – Oct 2028",
+      credentialId: "75914A40AE4634FA",
+      certNumber: "99A58N-50BEA4",
+      description: "Global Microsoft-issued certification validating proficiency in AI-assisted software development, prompt crafting, Copilot Chat, code generation, testing, and responsible AI practices.",
+      fileUrl: "/certificates/Copilot%20Certificate.pdf",
+      verifyUrl: "https://learn.microsoft.com/en-us/users/bokkisamvenkatasainivas-6770/credentials/certification/github-copilot?tab=credentials-tab",
+      icon: "simple-icons:githubcopilot",
+      badge: "Global Certification"
     }
   ],
   projects: [

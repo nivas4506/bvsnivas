@@ -28,6 +28,7 @@ const Navbar = () => {
     { name: 'Education', href: '#education' },
     { name: 'Skills', href: '#skills' },
     { name: 'Certificates', href: '#certificates' },
+    { name: 'Industrial', href: '#industrial-certificates' },
     { name: 'Projects', href: '#projects' },
     { name: 'Contact', href: '#contact' }
   ];
